@@ -1,0 +1,11 @@
+name: Question or idea
+description: A question about how the node works, or something you would like it to do.
+labels: ["question"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Your question or idea
+      description: For an idea, say what you are trying to do; that helps more than the feature alone.
+    validations:
+      required: true

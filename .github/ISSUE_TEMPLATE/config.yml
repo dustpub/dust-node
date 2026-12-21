@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/dustpub/dust-node/blob/main/SECURITY.md
+    about: Do not open a public issue. Email security@dust.pub.
+  - name: The node guide
+    url: https://dust.pub/run-a-node
+    about: How to start, update and move a node, what the logs mean, and how the snapshot is checked.
+  - name: API, RPC and explorer
+    url: https://dust.pub
+    about: This repository is for the node. For api.dust.pub, rpc.dust.pub and the explorer, start at the homepage.

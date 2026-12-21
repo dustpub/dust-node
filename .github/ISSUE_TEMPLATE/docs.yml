@@ -1,0 +1,19 @@
+name: Guide or documentation
+description: Something in the node guide, the README or ARCHITECTURE.md that is wrong, missing or unclear.
+labels: ["documentation"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: The page or file, and the section.
+      placeholder: https://dust.pub/run-a-node, "Already running a node?"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or unclear?
+      description: If you know what it should say, say so.
+    validations:
+      required: true

@@ -1,0 +1,65 @@
+name: Node problem
+description: A node that will not start, sync, connect or answer, or that behaves wrongly.
+labels: ["node"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never post the contents of your `dust-wallet` folder, a recovery phrase or a private key. Nobody from dust.pub will ask for them.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what the node did instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: When does it happen?
+      options:
+        - Starting for the first time (snapshot download or checks)
+        - Catching up with the chain
+        - Following the chain
+        - Connecting to the network (--participate)
+        - Answering work, or my node's status page
+        - Updating or moving the node
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines
+      description: The lines around the problem, from `docker logs --tail 200 dust-node`. Include the first ERROR or WARN line and a few lines before it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: How you run it
+      description: The `docker run` command or manifest you used, with anything private removed.
+      render: sh
+    validations:
+      required: true
+  - type: input
+    id: image
+    attributes:
+      label: Image
+      description: The output of `docker inspect dust-node --format '{{.Image}}'`, and when you last pulled it.
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Machine
+      description: Operating system, CPU type (amd64 or arm64), memory, and free disk.
+      placeholder: Ubuntu 24.04, amd64, 16 GB, 200 GB free on SSD
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node name or status page
+      description: Optional. Your node's name, or its page at nodes.dust.pub/node/…. The node key in that address is public.
